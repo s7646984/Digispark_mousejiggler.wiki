@@ -4,3 +4,6 @@ Mouse Jiggler code for the Digispark v3 ('ATTINY85 Development Board') USB board
 
 Device is detected as a HID mouse and the cursor moves 1px (right, up, left, down) randomly between the lower and upper cycle times. (Default 10-30 seconds) As the cursor is moving in a square it will always be approximately in the same location and not drift across the page. The onboard LED will blink every time the cursor is moved.
 
+![Digispark v3](https://raw.githubusercontent.com/s7646984/Digispark_mousejiggler/master/pictures/digispark.jpg)
+
+![Digispark Case](https://raw.githubusercontent.com/s7646984/Digispark_mousejiggler/master/pictures/case.jpg)
